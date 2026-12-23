@@ -43,4 +43,4 @@ In the invented shop, import aliases, re-exports, overrides, `super()`, `self` p
 - Wrapper functions inside decorators are not counted as callers. Counting them would make the result look worse.
 - One Python version, two packages. This is not a benchmark.
 
-Independent work by Ahad Ali Khan. Not affiliated with or endorsed by Graphify Labs. The shop is synthetic.
+Written by Ahad Ali Khan with AI assistance. Independent work. Not affiliated with or endorsed by Graphify Labs. The shop is synthetic.
